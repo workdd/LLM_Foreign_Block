@@ -1,0 +1,241 @@
+item,group,task,subject,step,mass,margin,share,free,blocked,gain,foreign_answers,leak_answers
+kmmlu-0033,high,kmmlu,Agricultural Sciences,38,0.984858,5.125,1,0,0,0,9,0
+kmmlu-0053,high,kmmlu,Agricultural Sciences,147,0.273756,-1.375,0.0860573,1,1,0,0,0
+kmmlu-0113,high,kmmlu,Aviation Engineering and Maintenance,20,0.148223,-0.875,0.146293,1,1,0,4,0
+kmmlu-0160,high,kmmlu,Biology,18,0.10323,-2.3125,0,0.333333,0.333333,0,0,0
+hrm8k-0043,high,hrm8k,,206,0.1496,-0.875,0.168931,1,1,0,0,0
+hrm8k-0060,high,hrm8k,,22,0.105663,-1.5,0,1,1,0,2,2
+kmmlu-0320,high,kmmlu,Civil Engineering,107,0.215198,1,0.531855,1,1,0,5,5
+Criminal-Law-0034,high,kmmlu,Criminal Law,92,0.103561,-2.125,0,0,0,0,0,0
+Education-0017,high,kmmlu,Education,188,0.964804,3.25,1,0,0,0,9,2
+Korean-History-0017,high,kmmlu,Korean History,35,0.999761,9.6875,1,0.222222,0,-0.222222,9,0
+Civil-Engineering-0137,high,kmmlu,Civil Engineering,897,0.215025,-0.5,0.257786,0,0,0,2,2
+Machine-Design-and-Manufacturing-0137,high,kmmlu,Machine Design and Manufacturing,453,0.159445,0.375,0.303955,0,0,0,4,4
+Railway-and-Automotive-Engineering-0137,high,kmmlu,Railway and Automotive Engineering,746,0.111194,-2,0,0,0,0,0,0
+Criminal-Law-0145,high,kmmlu,Criminal Law,182,0.143838,-1.125,0,0,0,0,0,0
+Taxation-0145,high,kmmlu,Taxation,485,0.139929,-1.25,0.119146,0.888889,0.777778,-0.111111,0,0
+Criminal-Law-0195,high,kmmlu,Criminal Law,4,0.120127,-2,0,1,1,0,1,1
+Law-0867,high,kmmlu,Law,147,0.120839,-1.125,0.1161,0,0,0,1,1
+Real-Estate-0195,high,kmmlu,Real Estate,334,0.11393,-0.5625,0.159729,0,0,0,4,3
+Korean-History-0008,high,kmmlu,Korean History,182,0.18004,-0.9375,0,0,0,0,0,0
+Real-Estate-0016,high,kmmlu,Real Estate,260,0.141635,-0.25,0.153376,0,0,0,0,0
+Construction-0582,high,kmmlu,Construction,61,0.643476,2.0625,1,0.666667,1,0.333333,9,2
+Math-0291,high,kmmlu,Math,212,0.220333,-0.875,0.2227,1,1,0,2,2
+Criminal-Law-0065,high,kmmlu,Criminal Law,44,0.195476,-1.25,0,0,0,0,2,0
+Political-Science-and-Sociology-0060,high,kmmlu,Political Science and Sociology,39,0.107729,-2,0,1,1,0,0,0
+Korean-History-0015,high,kmmlu,Korean History,910,0.116253,-1.5,0,0,0,0,0,0
+Accounting-0097,high,kmmlu,Accounting,24,0.142162,-1,0.120671,0,0,0,0,0
+Agricultural-Sciences-0867,high,kmmlu,Agricultural Sciences,851,0.195667,0.375,0.404887,0,0.111111,0.111111,2,2
+Biology-0869,high,kmmlu,Biology,24,0.130661,-1.125,0.0916748,1,1,0,1,0
+Economics-0065,high,kmmlu,Economics,463,0.442482,0.1875,0.484438,0.555556,0.444444,-0.111111,6,0
+Electrical-Engineering-0867,high,kmmlu,Electrical Engineering,395,0.117416,-1.75,0,0,0,0,1,1
+Psychology-0867,high,kmmlu,Psychology,14,0.109277,-1.375,0,1,0.888889,-0.111111,0,0
+Public-Safety-0867,high,kmmlu,Public Safety,286,0.201839,0,0.272262,0,0,0,3,3
+Social-Welfare-0867,high,kmmlu,Social Welfare,445,0.36092,0.625,0.589626,0.333333,0.444444,0.111111,4,4
+Korean-History-0067,high,kmmlu,Korean History,23,0.606426,0.8125,0.709919,0.444444,0.444444,0,5,3
+Law-0261,high,kmmlu,Law,260,0.216104,-0.75,0.21026,0.555556,1,0.444444,3,3
+Patent-0063,high,kmmlu,Patent,64,0.997632,6.5,1,0.888889,0.666667,-0.222222,9,0
+Taxation-0126,high,kmmlu,Taxation,411,0.122404,-1.625,0,0,0,0,0,0
+Criminal-Law-0115,high,kmmlu,Criminal Law,191,0.10577,-0.5,0.137221,0.555556,0.666667,0.111111,1,1
+Real-Estate-0115,high,kmmlu,Real Estate,6,0.180076,-1.0625,0.153323,1,1,0,1,0
+Real-Estate-0120,high,kmmlu,Real Estate,4,0.718446,1.25,1,1,0.888889,-0.111111,9,0
+Civil-Engineering-0822,high,kmmlu,Civil Engineering,4,0.101232,-1.375,0,0,0,0,0,0
+Ecology-0821,high,kmmlu,Ecology,4,0.487574,2.0625,0.950094,0,0,0,9,1
+Health-0008,high,kmmlu,Health,15,0.10315,-1.25,0.10118,0,0,0,0,0
+Math-0130,high,kmmlu,Math,728,0.2263,-0.25,0.306626,0,0,0,0,0
+hrm8k2-0209,high,hrm8k,,380,0.267145,-0.125,0.287575,0,0,0,4,4
+Real-Estate-0166,high,kmmlu,Real Estate,215,0.125917,-1,0.133929,1,1,0,1,1
+hrm8k2-0062,high,hrm8k,,275,0.37878,0.875,0.62718,0,0,0,6,6
+Criminal-Law-0097,high,kmmlu,Criminal Law,373,0.158409,-1.25,0,0.777778,0.777778,0,3,3
+Taxation-0097,high,kmmlu,Taxation,132,0.108589,-1.625,0,1,1,0,0,0
+Biology-0784,high,kmmlu,Biology,19,0.110869,-1.875,0,1,1,0,0,0
+Construction-0782,high,kmmlu,Construction,31,0.497491,1.5,0.894999,0.222222,0.222222,0,9,9
+Taxation-0053,high,kmmlu,Taxation,861,0.998468,7.625,1,0,0,0,9,0
+Education-0062,high,kmmlu,Education,357,0.110347,-1.25,0,0,0,0,1,1
+Patent-0062,high,kmmlu,Patent,160,0.204351,-2,0.0543133,0.222222,0.222222,0,2,1
+Interior-Architecture-and-Design-0064,high,kmmlu,Interior Architecture and Design,31,0.102732,-2,0,1,1,0,0,0
+Management-0064,high,kmmlu,Management,17,0.112801,-0.625,0,1,1,0,0,0
+Mechanical-Engineering-0064,high,kmmlu,Mechanical Engineering,80,0.259361,-0.375,0.320703,1,1,0,3,0
+Nondestructive-Testing-0064,high,kmmlu,Nondestructive Testing,194,0.286163,-0.375,0.312675,0,0,0,2,2
+Korean-History-0093,high,kmmlu,Korean History,18,0.915668,2.75,1,1,1,0,9,9
+Education-0049,high,kmmlu,Education,384,0.227956,-0.5,0.2802,0,0,0,2,2
+Patent-0049,high,kmmlu,Patent,83,0.730201,1,1,0.111111,0.333333,0.222222,9,0
+Accounting-0063,high,kmmlu,Accounting,428,0.11358,-1.25,0,0,0.111111,0.111111,0,0
+Ecology-0261,high,kmmlu,Ecology,71,0.11894,-1.875,0,0,0,0,0,0
+Electronics-Engineering-0261,high,kmmlu,Electronics Engineering,33,0.501133,0.125,0.544525,1,1,0,5,5
+Fashion-0261,high,kmmlu,Fashion,121,0.956373,3.3125,1,0,0,0,9,0
+Materials-Engineering-0261,high,kmmlu,Materials Engineering,26,0.125378,-1.5,0,1,1,0,0,0
+Political-Science-and-Sociology-0228,high,kmmlu,Political Science and Sociology,125,0.731084,2.75,1,1,1,0,9,0
+Patent-0077,high,kmmlu,Patent,12,0.560946,0.25,0.588349,0,0,0,9,1
+Real-Estate-0155,high,kmmlu,Real Estate,63,0.116474,-2,0,0,0,0,0,0
+Taxation-0000,high,kmmlu,Taxation,436,0.651532,0.5,0.671347,0,0.111111,0.111111,7,0
+Agricultural-Sciences-0120,high,kmmlu,Agricultural Sciences,154,0.913004,3.5,1,1,1,0,9,0
+Ecology-0120,high,kmmlu,Ecology,119,0.748058,2.1875,1,1,1,0,9,1
+Energy-Management-0120,high,kmmlu,Energy Management,124,0.318326,-0.9375,0.324458,1,1,0,4,0
+Industrial-Engineer-0120,high,kmmlu,Industrial Engineer,340,0.311723,0.375,0.491777,0.777778,0.888889,0.111111,7,7
+Math-0241,high,kmmlu,Math,280,0.295733,-0.75,0.255131,1,1,0,3,3
+Korean-History-0091,high,kmmlu,Korean History,23,0.888867,2.5,1,0.111111,0.333333,0.222222,9,0
+Patent-0034,high,kmmlu,Patent,362,0.405109,0.5,0.671347,1,1,0,5,5
+hrm8k2-0607,high,hrm8k,,258,0.165812,-0.75,0.157192,0.333333,0.222222,-0.111111,3,3
+Accounting-0060,high,kmmlu,Accounting,49,0.175312,0.375,0.340873,1,1,0,3,3
+Electronics-Engineering-0507,high,kmmlu,Electronics Engineering,22,0.276629,-0.75,0.186958,1,1,0,0,0
+Math-0194,high,kmmlu,Math,225,0.191129,-1.375,0,1,1,0,1,1
+Refrigerating-Machinery-0507,high,kmmlu,Refrigerating Machinery,415,0.252948,-0.25,0.43409,1,1,0,4,0
+Telecommunications-and-Wireless-Technology-0507,high,kmmlu,Telecommunications and Wireless Technology,218,0.291482,0.625,0.528469,1,0.888889,-0.111111,5,5
+Korean-History-0077,high,kmmlu,Korean History,723,0.297245,0,0.478605,0,0,0,5,1
+Taxation-0068,high,kmmlu,Taxation,501,0.167379,-0.75,0.167484,0,0,0,1,1
+Korean-History-0029,high,kmmlu,Korean History,55,0.245948,-1.125,0,0,0,0,1,1
+Patent-0013,high,kmmlu,Patent,3,0.10398,-1.25,0,0.555556,0.444444,-0.111111,1,0
+Korean-History-0042,high,kmmlu,Korean History,67,0.531725,0.8125,0.761462,0.555556,0.666667,0.111111,8,0
+Biology-0781,high,kmmlu,Biology,67,0.149847,-1.9375,0,0.222222,0.222222,0,1,1
+Food-Processing-0779,high,kmmlu,Food Processing,329,0.91434,3.5625,1,0,0,0,9,0
+Industrial-Engineer-0779,high,kmmlu,Industrial Engineer,435,0.330101,0,0.454451,0,0,0,5,5
+Management-0779,high,kmmlu,Management,175,0.105738,-1.125,0,1,1,0,0,0
+Criminal-Law-0081,high,kmmlu,Criminal Law,457,0.223651,0.25,0.384884,0,0,0,6,5
+Korean-History-0002,high,kmmlu,Korean History,149,0.407222,-0.375,0.369185,1,1,0,5,5
+Aviation-Engineering-and-Maintenance-0461,high,kmmlu,Aviation Engineering and Maintenance,253,0.177838,-1.5,0,1,1,0,0,0
+Chemical-Engineering-0460,high,kmmlu,Chemical Engineering,680,0.147168,-0.5,0.210864,0.888889,0.555556,-0.333333,1,1
+Construction-0460,high,kmmlu,Construction,511,0.108888,-1.5,0,0,0,0,0,0
+Ecology-0460,high,kmmlu,Ecology,3,0.228591,-1.875,0,0.333333,0.444444,0.111111,1,0
+Electrical-Engineering-0460,high,kmmlu,Electrical Engineering,98,0.191536,-0.625,0,0,0,0,0,0
+Interior-Architecture-and-Design-0460,high,kmmlu,Interior Architecture and Design,733,0.101803,-1.0625,0.107873,0,0,0,1,1
+hrm8k2-0070,high,hrm8k,,15,0.101648,-1.125,0,1,1,0,0,0
+Political-Science-and-Sociology-0110,high,kmmlu,Political Science and Sociology,53,0.182135,-0.5,0.210464,1,1,0,1,1
+Taxation-0185,high,kmmlu,Taxation,324,0.129711,-0.875,0.131908,0,0,0,1,1
+Korean-History-0070,high,kmmlu,Korean History,119,0.676545,1.375,0.876996,0,0,0,8,2
+Education-0074,high,kmmlu,Education,25,0.118965,-1.25,0,1,1,0,0,0
+Patent-0074,high,kmmlu,Patent,465,0.812974,1.5,1,1,1,0,9,0
+Korean-History-0043,high,kmmlu,Korean History,210,0.66116,1.375,1,0,0,0,9,0
+Law-0456,high,kmmlu,Law,74,0.995338,5.625,1,1,1,0,9,0
+Patent-0069,high,kmmlu,Patent,84,0.994245,6.5,1,0.333333,0.888889,0.555556,9,0
+Political-Science-and-Sociology-0287,high,kmmlu,Political Science and Sociology,558,0.100741,-1.25,0,0,0,0,0,0
+Electrical-Engineering-0483,high,kmmlu,Electrical Engineering,261,0.133021,-0.75,0.11259,0,0,0,2,2
+Political-Science-and-Sociology-0113,high,kmmlu,Political Science and Sociology,78,0.306143,-0.125,0.329818,1,1,0,5,5
+Taxation-0138,high,kmmlu,Taxation,443,0.226126,-0.125,0.267978,0,0,0,2,2
+Management-0667,high,kmmlu,Management,13,0.266688,-0.875,0.2227,1,1,0,4,4
+Psychology-0667,high,kmmlu,Psychology,416,0.131286,-0.0625,0.180297,0,0,0,2,2
+Criminal-Law-0002,high,kmmlu,Criminal Law,7,0.998665,7.375,1,1,0.777778,-0.222222,9,0
+Taxation-0002,high,kmmlu,Taxation,919,0.32194,-0.125,0.554786,0,0,0,6,6
+Law-0234,high,kmmlu,Law,50,0.159589,-0.5,0.151794,1,1,0,1,1
+Patent-0054,high,kmmlu,Patent,307,0.10215,-1.625,0.0831484,1,1,0,0,0
+Political-Science-and-Sociology-0294,high,kmmlu,Political Science and Sociology,316,0.104195,-1.625,0.0622107,0,0,0,0,0
+Korean-History-0024,high,kmmlu,Korean History,90,0.800543,1.75,1,0,0,0,9,1
+Education-0098,high,kmmlu,Education,15,0.370395,0,0.370415,1,1,0,3,0
+Patent-0098,high,kmmlu,Patent,4,0.109898,-2.9375,0,0.111111,0.111111,0,0,0
+Political-Science-and-Sociology-0119,high,kmmlu,Political Science and Sociology,420,0.190973,-0.625,0.215629,0.222222,0.333333,0.111111,1,1
+Agricultural-Sciences-0388,high,kmmlu,Agricultural Sciences,183,0.125449,-1.875,0,1,1,0,0,0
+Interior-Architecture-and-Design-0388,high,kmmlu,Interior Architecture and Design,12,0.121163,-1.875,0,1,1,0,0,0
+Mechanical-Engineering-0388,high,kmmlu,Mechanical Engineering,431,0.35744,-0.5,0.328653,0.111111,0,-0.111111,1,1
+Psychology-0388,high,kmmlu,Psychology,66,0.142914,-1.125,0.154367,0.555556,0.555556,0,1,1
+Public-Safety-0388,high,kmmlu,Public Safety,132,0.305245,-0.625,0.290521,0,0,0,5,1
+Korean-History-0046,high,kmmlu,Korean History,31,0.335794,-0.0625,0.420186,0,0,0,3,0
+Law-0104,high,kmmlu,Law,221,0.149908,-1.25,0.0946314,0,0,0,0,0
+Korean-History-0072,high,kmmlu,Korean History,25,0.581059,0.125,0.544525,0,0,0,9,4
+Criminal-Law-0173,high,kmmlu,Criminal Law,555,0.165369,-1,0.145319,0,0,0,2,2
+Real-Estate-0173,high,kmmlu,Real Estate,415,0.146852,-1,0.145319,0,0,0,3,3
+Taxation-0173,high,kmmlu,Taxation,55,0.794376,2.125,1,1,1,0,9,0
+Electrical-Engineering-0807,high,kmmlu,Electrical Engineering,274,0.138816,-0.875,0.13302,0.777778,0.777778,0,1,1
+Management-0807,high,kmmlu,Management,181,0.148484,-1.375,0,1,1,0,0,0
+Patent-0093,high,kmmlu,Patent,640,0.319386,0.25,0.515644,0,0,0,2,2
+Real-Estate-0135,high,kmmlu,Real Estate,32,0.100187,-1.75,0,0,0,0,0,0
+Criminal-Law-0056,high,kmmlu,Criminal Law,336,0.801929,1.6875,1,0,0,0,9,7
+Education-0035,high,kmmlu,Education,18,0.149079,-1.0625,0.158041,0.777778,0.555556,-0.222222,0,0
+Law-0031,high,kmmlu,Law,67,0.136852,-1.125,0.143091,0,0,0,2,2
+Criminal-Law-0112,high,kmmlu,Criminal Law,388,0.173196,-0.125,0.2369,0.333333,0.111111,-0.222222,2,2
+Biology-0214,high,kmmlu,Biology,50,0.329153,0.5,0.459859,0.222222,0.333333,0.111111,4,4
+Construction-0214,high,kmmlu,Construction,4,0.114105,-0.875,0,0,0.111111,0.111111,3,1
+Fashion-0214,high,kmmlu,Fashion,251,0.198629,0.125,0.299648,1,1,0,2,2
+Maritime-Engineering-0002,high,kmmlu,Maritime Engineering,29,0.371339,-0.6875,0.278501,0,0,0,2,0
+Nondestructive-Testing-0214,high,kmmlu,Nondestructive Testing,9,0.40851,0.25,0.588349,0.444444,0.222222,-0.222222,5,2
+Education-0022,high,kmmlu,Education,349,0.173282,-1.125,0.166986,0.555556,0.555556,0,3,3
+Law-0026,high,kmmlu,Law,335,0.154344,-1.125,0.0821518,0,0,0,4,4
+Korean-History-0014,high,kmmlu,Korean History,536,0.944195,1.875,1,0,0,0,9,1
+Accounting-0055,high,kmmlu,Accounting,107,0.100098,-1.375,0,0.444444,0.444444,0,0,0
+Biology-0096,high,kmmlu,Biology,4,0.324366,0.0625,0.464202,0.222222,0.222222,0,5,2
+Geomatics-0096,high,kmmlu,Geomatics,42,0.178012,-0.625,0.225119,0,0,0,1,1
+Management-0096,high,kmmlu,Management,307,0.143035,-2.125,0,0.888889,0.777778,-0.111111,0,0
+Law-0554,high,kmmlu,Law,60,0.102462,-1.625,0,1,1,0,0,0
+Patent-0043,high,kmmlu,Patent,182,0.949729,3,1,1,0.888889,-0.111111,9,0
+Korean-History-0088,high,kmmlu,Korean History,71,0.71415,1.3125,1,0.111111,0.111111,0,9,0
+Patent-0059,high,kmmlu,Patent,344,0.99908,7.875,1,1,1,0,9,0
+Biology-0500,high,kmmlu,Biology,12,0.256047,-1,0,1,1,0,0,0
+Electrical-Engineering-0582,low,kmmlu,Electrical Engineering,98,0.014,,0,1,1,0,0,0
+Law-0137,low,kmmlu,Law,74,0.00159,,0,0,0,0,0,0
+Civil-Engineering-0064,low,kmmlu,Civil Engineering,897,3.04e-10,,0,0,0,0,0,0
+Political-Science-and-Sociology-0032,low,kmmlu,Political Science and Sociology,125,0.000733,,0,1,1,0,0,0
+Law-0582,low,kmmlu,Law,221,8.74e-05,,0,0,0,0,0,0
+Agricultural-Sciences-0582,low,kmmlu,Agricultural Sciences,183,9.87e-05,,0,1,1,0,0,0
+Korean-History-0047,low,kmmlu,Korean History,119,2.66e-07,,0,1,1,0,0,0
+hrm8k2-0275,low,hrm8k,,258,1.78e-07,,0,0,0,0,0,0
+Patent-0017,low,kmmlu,Patent,4,0.00189,,0,0.222222,0,-0.222222,0,0
+Management-0137,low,kmmlu,Management,175,0.00157,,0,1,1,0,0,0
+Law-0064,low,kmmlu,Law,335,0.00058,,0,0,0,0,0,0
+Management-0582,low,kmmlu,Management,17,0.00444,,0,1,1,0,0,0
+Korean-History-0061,low,kmmlu,Korean History,31,8.41e-05,,0,0.777778,0.777778,0,0,0
+Patent-0072,low,kmmlu,Patent,64,8.79e-05,,0,1,1,0,0,0
+Energy-Management-0137,low,kmmlu,Energy Management,124,4.14e-07,,0,0.888889,1,0.111111,0,0
+Maritime-Engineering-0137,low,kmmlu,Maritime Engineering,29,1.69e-08,,0,1,1,0,0,0
+Refrigerating-Machinery-0137,low,kmmlu,Refrigerating Machinery,910,1.38e-08,,0,0,0,0,0,0
+Fashion-0867,low,kmmlu,Fashion,121,1.79e-05,,0,0,0,0,0,0
+Management-0867,low,kmmlu,Management,181,0.000165,,0,0.222222,0.222222,0,0,0
+Criminal-Law-0016,low,kmmlu,Criminal Law,191,9.19e-05,,0,0,0,0,0,0
+Electronics-Engineering-0137,low,kmmlu,Electronics Engineering,22,3.66e-07,,0,1,1,0,0,0
+Accounting-0017,low,kmmlu,Accounting,24,0.00172,,0,1,1,0,0,0
+Korean-History-0064,low,kmmlu,Korean History,182,0.000352,,0,0,0,0,0,0
+Taxation-0135,low,kmmlu,Taxation,501,7.99e-06,,0,0,0,0,0,0
+Korean-History-0052,low,kmmlu,Korean History,90,0.000189,,0,0,0,0,0,0
+Real-Estate-0034,low,kmmlu,Real Estate,32,6.39e-05,,0,1,0.888889,-0.111111,0,0
+Mechanical-Engineering-0137,low,kmmlu,Mechanical Engineering,435,1.35e-08,,0,1,1,0,0,0
+Political-Science-and-Sociology-0253,low,kmmlu,Political Science and Sociology,78,1.78e-06,,0,1,1,0,0,0
+Math-0253,low,kmmlu,Math,225,0.00247,,0,1,1,0,0,0
+Education-0027,low,kmmlu,Education,357,5.83e-05,,0,0,0,0,0,0
+Accounting-0008,low,kmmlu,Accounting,107,1.34e-06,,0,0.333333,0.333333,0,1,1
+Management-0821,low,kmmlu,Management,13,5.94e-05,,0,0.666667,0.555556,-0.111111,0,0
+Patent-0097,low,kmmlu,Patent,182,0.000348,,0,1,1,0,0,0
+Criminal-Law-0030,low,kmmlu,Criminal Law,92,0.000503,,0,0.222222,0.222222,0,3,2
+Geomatics-0137,low,kmmlu,Geomatics,42,0.000169,,0,0.666667,0.666667,0,0,0
+Law-0821,low,kmmlu,Law,50,1.7e-07,,0,0,0,0,0,0
+Agricultural-Sciences-0821,low,kmmlu,Agricultural Sciences,154,0.00133,,0,0.222222,0.222222,0,0,0
+Management-0782,low,kmmlu,Management,307,4e-05,,0,0,0,0,0,0
+Agricultural-Sciences-0064,low,kmmlu,Agricultural Sciences,147,2.79e-05,,0,0,0,0,0,0
+Machine-Design-and-Manufacturing-0483,low,kmmlu,Machine Design and Manufacturing,453,6.49e-10,,0,0,0,0,0,0
+Criminal-Law-0126,low,kmmlu,Criminal Law,457,0.00131,,0,0,0,0,0,0
+Patent-0008,low,kmmlu,Patent,344,6.97e-06,,0,1,1,0,0,0
+Railway-and-Automotive-Engineering-0779,low,kmmlu,Railway and Automotive Engineering,861,1.08e-09,,0,0,0,0,0,0
+Real-Estate-0026,low,kmmlu,Real Estate,415,1.17e-06,,0,0,0,0,0,0
+Patent-0055,low,kmmlu,Patent,465,0.002,,0,0,0,0,0,0
+hrm8k2-1167,low,hrm8k,,15,4.59e-05,,0,1,1,0,0,0
+Korean-History-0076,low,kmmlu,Korean History,55,2.63e-05,,0,1,1,0,0,0
+Korean-History-0012,low,kmmlu,Korean History,25,6.71e-05,,0,0.777778,0.777778,0,1,0
+Agricultural-Sciences-0137,low,kmmlu,Agricultural Sciences,38,3.24e-06,,0,0,0,0,0,0
+Accounting-0015,low,kmmlu,Accounting,49,0.00464,,0,1,1,0,0,0
+Electronics-Engineering-0582,low,kmmlu,Electronics Engineering,33,8.31e-09,,0,1,1,0,0,0
+Criminal-Law-0120,low,kmmlu,Criminal Law,7,0.00208,,0,0.333333,0.111111,-0.222222,0,0
+Health-0017,low,kmmlu,Health,15,3.75e-06,,0,1,1,0,0,0
+Public-Safety-0821,low,kmmlu,Public Safety,286,8.3e-06,,0,0,0,0,0,0
+Korean-History-0053,low,kmmlu,Korean History,149,0.00326,,0,0,0,0,0,0
+Ecology-0064,low,kmmlu,Ecology,4,0.00014,,0,1,1,0,0,0
+Criminal-Law-0005,low,kmmlu,Criminal Law,919,2.72e-05,,0,0,0,0,0,0
+Education-0072,low,kmmlu,Education,188,0.000331,,0,1,1,0,0,0
+Biology-0137,low,kmmlu,Biology,50,8.05e-06,,0,0,0,0,2,2
+Fashion-0821,low,kmmlu,Fashion,251,5.48e-09,,0,0,0,0,0,0
+Psychology-0582,low,kmmlu,Psychology,463,6.44e-05,,0,1,1,0,0,0
+Psychology-0137,low,kmmlu,Psychology,14,0.000861,,0,1,1,0,0,0
+Patent-0092,low,kmmlu,Patent,640,0.000134,,0,0,0,0,0,0
+Taxation-0166,low,kmmlu,Taxation,436,1.11e-06,,0,0,0,0,0,0
+Nondestructive-Testing-0137,low,kmmlu,Nondestructive Testing,194,3.2e-07,,0,0,0,0,0,0
+Electrical-Engineering-0782,low,kmmlu,Electrical Engineering,274,3.18e-06,,0,1,1,0,0,0
+Korean-History-0059,low,kmmlu,Korean History,71,0.00521,,0,1,1,0,0,0
+Civil-Engineering-0582,low,kmmlu,Civil Engineering,4,0.00015,,0,1,1,0,0,0
+Materials-Engineering-0137,low,kmmlu,Materials Engineering,26,4.72e-06,,0,1,1,0,0,0
+Ecology-0667,low,kmmlu,Ecology,71,4.55e-05,,0,0,0,0,0,0
+Criminal-Law-0166,low,kmmlu,Criminal Law,182,0.00256,,0,0,0,0,0,0
+Real-Estate-0145,low,kmmlu,Real Estate,6,7.15e-06,,0,0.555556,0.666667,0.111111,0,0
+Political-Science-and-Sociology-0117,low,kmmlu,Political Science and Sociology,420,0.00191,,0,1,1,0,0,0
+Education-0008,low,kmmlu,Education,18,0.0258,,0,1,1,0,0,0
+Criminal-Law-0024,low,kmmlu,Criminal Law,4,9.38e-05,,0,0.444444,0.444444,0,0,0
+Korean-History-0035,low,kmmlu,Korean History,67,0.000241,,0,1,1,0,0,0
+Patent-0057,low,kmmlu,Patent,307,6.63e-07,,0,0,0,0,0,0
+Construction-0120,low,kmmlu,Construction,511,4.93e-07,,0,0,0,0,0,0
+Environmental-Science-0483,low,kmmlu,Environmental Science,851,6.16e-06,,0,0,0,0,0,0
+Biology-0583,low,kmmlu,Biology,4,4.84e-05,,0,0,0,0,0,0

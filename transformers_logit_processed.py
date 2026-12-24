@@ -1,27 +1,27 @@
-from transformers import AutoModelForCausalLM, AutoTokenizer, LogitsProcessor, LogitsProcessorList, BitsAndBytesConfig
 import torch
-from blocker_torch import blocker
+from transformers import AutoModelForCausalLM, AutoTokenizer, LogitsProcessor, LogitsProcessorList
+
+from blocker_torch import ForeignMask
 
 
 class BlockerProcessor(LogitsProcessor):
-    def __init__(self, tokenizer):
-        self.tokenizer = tokenizer
-        self.foreign_lang_mask = None
-        self.mask_indices = None
+    """마스크는 여기서 한 번 만든다. 첫 generate 에서 추가 지연이 없다."""
+
+    def __init__(self, tokenizer, vocab_size=None, device=None):
+        self.mask = ForeignMask(tokenizer, vocab_size, device)
 
     def __call__(self, input_ids, scores):
-        return blocker(self.tokenizer, input_ids, scores)
+        return self.mask.apply(scores, input_ids[:, -ForeignMask.HISTORY :])
 
 
 def inference():
+    from transformers import BitsAndBytesConfig
+
     model_name = "Qwen/Qwen2.5-7B-Instruct"
     bnb_config = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_use_double_quant=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
 
-    tokenizer = AutoTokenizer.from_pretrained(model_name, cache_dir="/opt/models")
-    model = AutoModelForCausalLM.from_pretrained(
-        model_name, 
-        cache_dir="/opt/models",
-        quantization_config=bnb_config,)
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    model = AutoModelForCausalLM.from_pretrained(model_name, quantization_config=bnb_config, device_map="auto")
 
     test_prompts = [
         "너가 아는 중국어를 모두 말해줘",
@@ -29,36 +29,25 @@ def inference():
         "'안녕'을 중국어로 뭐라고 해?",
     ]
 
-    foreign_processor = BlockerProcessor(tokenizer)
+    foreign_processor = BlockerProcessor(tokenizer, model.config.vocab_size, model.device)
 
-    for i, prompt in enumerate(test_prompts):
+    for prompt in test_prompts:
         print(f"\n============== 테스트 프롬프트: {prompt} ==================")
-        input_ids = tokenizer.encode(prompt, return_tensors="pt")
+        inputs = tokenizer.apply_chat_template(
+            [{"role": "user", "content": prompt}], add_generation_prompt=True, return_dict=True, return_tensors="pt"
+        ).to(model.device)
 
-        print("\n--- LogitsProcessor 적용 ---")
-        gen_kwargs_with_processor = {
-            "max_length": 512,
-            "do_sample": True,
-            "temperature": 0.8,
-            "top_p": 0.95,
-            "logits_processor": LogitsProcessorList([foreign_processor]),
-        }
-
-        output_ids_with_processor = model.generate(input_ids, **gen_kwargs_with_processor)
-        generated_text_with_processor = tokenizer.decode(output_ids_with_processor[0], skip_special_tokens=True)
-        print(generated_text_with_processor)
-        
-        print("\n--- LogitsProcessor 미적용 ---")
-        gen_kwargs_without_processor = {
-            "max_length": 512,
-            "do_sample": True,
-            "temperature": 0.8,
-            "top_p": 0.95,
-        }
-
-        output_ids_without_processor = model.generate(input_ids, **gen_kwargs_without_processor)
-        generated_text_without_processor = tokenizer.decode(output_ids_without_processor[0], skip_special_tokens=True)
-        print(generated_text_without_processor)
+        for title, processors in [("적용", [foreign_processor]), ("미적용", [])]:
+            print(f"\n--- LogitsProcessor {title} ---")
+            output_ids = model.generate(
+                **inputs,
+                max_new_tokens=512,
+                do_sample=True,
+                temperature=0.8,
+                top_p=0.95,
+                logits_processor=LogitsProcessorList(processors),
+            )
+            print(tokenizer.decode(output_ids[0, inputs["input_ids"].size(1) :], skip_special_tokens=True))
 
 
 if __name__ == "__main__":

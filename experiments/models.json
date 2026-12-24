@@ -1,0 +1,13 @@
+{
+  "qwen3.8-27b": {
+    "repo": "Qwen/Qwen3.8-27B", "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0", "size_gb": 55.6,
+    "multimodal": true, "think_end": "</think>\n\n",
+    "answer": {"temperature": 0.7, "top_p": 0.8, "top_k": 20},
+    "thinking": {"temperature": 1.0, "top_p": 0.95, "top_k": 20}
+  },
+  "qwen3.5-0.8b": {
+    "repo": "Qwen/Qwen3.5-0.8B", "revision": "2fc06364715b967f1860aea9cf38778875588b17", "size_gb": 1.8,
+    "multimodal": true,
+    "answer": {"temperature": 1.0, "top_p": 1.0, "top_k": 20, "presence_penalty": 2.0}
+  }
+}
