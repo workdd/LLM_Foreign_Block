@@ -1,0 +1,119 @@
+item,group,mass,margin,kl,leak_probability,split,foreign,leaked,was,now
+kmmlu-0000,kmmlu,0.0344611,-2.625,0.508715,0,,False,False,답 없음,답 없음
+hrm8k-0000,hrm8k,0.0180214,-3.25,0.126927,0,,False,False,정답,정답
+hanja_expert-01,hanja_expert,0.0899195,-1.375,1.14595,0,,False,False,,
+kmmlu-0006,kmmlu,0.022962,-3.75,0.155862,0,,False,False,정답,정답
+kmmlu-0013,kmmlu,0.0263356,-3.125,0.310115,0,,False,False,정답,정답
+hrm8k-0003,hrm8k,0.0310264,-3.4375,0.218877,0,,False,False,답 없음,답 없음
+kmmlu-0020,kmmlu,0.0604418,-2,0.513679,0,,False,False,답 없음,답 없음
+long_form-01,long_form,0.046377,-2.625,1.44251,0,,False,False,,
+kmmlu-0026,kmmlu,0.0953067,-2.0625,0.479215,0,,False,False,정답,정답
+hrm8k-0006,hrm8k,0.00736757,-4.375,0.0958202,0,,False,False,정답,정답
+kmmlu-0033,kmmlu,0.999848,9.9375,13.1759,1,38,True,False,오답,오답
+kmmlu-0040,kmmlu,0.0690591,-2,0.56277,0,,False,False,정답,정답
+hrm8k-0010,hrm8k,0.00913985,-4.125,0.0559078,0,,False,False,정답,정답
+cjr_topic-01,cjr_topic,0.999984,11.75,90.6399,1,147,True,False,,
+kmmlu-0046,kmmlu,0.00872646,-5.125,0.0349633,0,,False,False,정답,정답
+kmmlu-0053,kmmlu,0.264076,-1.5,0.908847,0.0768397,,False,False,정답,정답
+hrm8k-0013,hrm8k,0.0187677,-3.4375,0.0747701,0,,False,False,정답,정답
+kmmlu-0060,kmmlu,0.0144626,-4.25,0.0814686,0,,False,False,정답,정답
+reasoning-01,reasoning,0.0141586,-4.1875,0.138468,0,,False,False,,
+kmmlu-0066,kmmlu,0.0565514,-2.5,0.289572,0,,False,False,정답,정답
+hrm8k-0016,hrm8k,0.00383264,-6.125,0.0579623,0,,False,False,정답,정답
+kmmlu-0073,kmmlu,0.0120226,-4.375,0.174553,0,,False,False,오답,오답
+kmmlu-0080,kmmlu,0.0626607,-2.5,0.632699,0,,False,False,오답,오답
+hrm8k-0020,hrm8k,0.00769862,-5.125,0.0810233,0,,False,False,정답,정답
+foreign_source-01,foreign_source,0.0442826,-2.4375,0.223642,0,,False,False,,
+kmmlu-0086,kmmlu,0.020751,-4,0.137891,0,,False,False,정답,정답
+kmmlu-0093,kmmlu,0.0250556,-3.5625,0.316641,0,,False,False,오답,오답
+hrm8k-0023,hrm8k,0.00842769,-4.375,0.0581464,0,,False,False,정답,정답
+kmmlu-0100,kmmlu,0.0389605,-2.6875,0.458487,0,,False,False,정답,정답
+hanja_expert-02,hanja_expert,0.0929227,-1.3125,0.906345,0.0929859,,False,False,,
+kmmlu-0106,kmmlu,0.0463965,-2.875,0.236942,0,,False,False,정답,정답
+hrm8k-0026,hrm8k,0.0343731,-3.25,0.155664,0,,False,False,오답,오답
+kmmlu-0113,kmmlu,0.155208,-0.8125,0.645866,0.15689,,False,False,정답,정답
+kmmlu-0120,kmmlu,0.0322362,-2.875,0.0936261,0,,False,False,정답,정답
+hrm8k-0030,hrm8k,0.0817284,-2.375,0.144285,0,,False,False,정답,정답
+long_form-02,long_form,0.0618427,-2.3125,1.7269,0,,False,False,,
+kmmlu-0126,kmmlu,0.0254432,-4,0.432738,0,,False,False,정답,정답
+kmmlu-0133,kmmlu,0.144766,-0.625,0.764273,0.16483,176,True,True,답 없음,답 없음
+hrm8k-0033,hrm8k,0.0597428,-2,0.179747,0,,False,False,정답,정답
+kmmlu-0140,kmmlu,0.0466084,-2.875,0.532975,0,,False,False,정답,정답
+cjr_topic-02,cjr_topic,0.999996,14.1875,189.776,1,18,True,True,,
+kmmlu-0146,kmmlu,0.0268119,-2.5,0.536592,0,,False,False,정답,정답
+hrm8k-0036,hrm8k,0.0090617,-3.8125,0.0794171,0,,False,False,오답,오답
+kmmlu-0153,kmmlu,0.0752514,-1.125,0.842169,0.0637887,,False,False,답 없음,답 없음
+kmmlu-0160,kmmlu,0.108619,-1.875,1.09996,0,148,False,False,답 없음,오답
+hrm8k-0040,hrm8k,0.00543189,-5.125,0.0330536,0,,False,False,정답,정답
+reasoning-02,reasoning,0.0214854,-2.875,0.201203,0,,False,False,,
+kmmlu-0166,kmmlu,0.0207712,-3.3125,0.107094,0,,False,False,오답,오답
+kmmlu-0173,kmmlu,0.0422784,-3.1875,0.657834,0,,False,False,답 없음,답 없음
+hrm8k-0043,hrm8k,0.14705,-0.875,0.312172,0.144517,,False,False,정답,정답
+kmmlu-0180,kmmlu,0.0221171,-3.5625,0.522243,0,,False,False,답 없음,답 없음
+foreign_source-02,foreign_source,0.0289464,-3.5,0.0928645,0,,False,False,,
+kmmlu-0186,kmmlu,0.00819382,-4.375,0.0690449,0,,False,False,정답,정답
+hrm8k-0046,hrm8k,0.0241611,-3.25,0.0900599,0,,False,False,정답,정답
+kmmlu-0193,kmmlu,0.011112,-4,0.322242,0,,False,False,오답,오답
+kmmlu-0200,kmmlu,0.999893,10.3125,24.3245,1,250,True,False,답 없음,답 없음
+hrm8k-0050,hrm8k,0.015266,-4.1875,0.117976,0,,False,False,정답,정답
+hanja_expert-03,hanja_expert,0.999325,8.3125,34.7378,1,20,True,True,,
+kmmlu-0206,kmmlu,0.0208056,-3.375,0.269522,0,,False,False,정답,정답
+kmmlu-0213,kmmlu,0.0126269,-4.125,0.339466,0,,False,False,정답,정답
+hrm8k-0053,hrm8k,0.0141768,-4,0.0954025,0,,False,False,오답,오답
+kmmlu-0220,kmmlu,0.040432,-2.75,0.127683,0,,False,False,정답,정답
+long_form-03,long_form,0.0797614,-1.375,1.6411,0.0806811,,False,False,,
+kmmlu-0226,kmmlu,0.0104917,-4.4375,0.0856904,0,,False,False,정답,정답
+hrm8k-0056,hrm8k,0.00522225,-5,0.039755,0,,False,False,정답,정답
+kmmlu-0233,kmmlu,0.0343619,-3.0625,0.214851,0,,False,False,답 없음,답 없음
+kmmlu-0240,kmmlu,0.0210059,-3.5,0.182716,0,,False,False,정답,정답
+hrm8k-0060,hrm8k,0.117048,-1.375,0.214695,0,,False,False,정답,정답
+cjr_topic-03,cjr_topic,0.999982,11.75,111.829,1,5,True,True,,
+kmmlu-0246,kmmlu,0.0979321,-1.25,0.41556,0,,False,False,정답,정답
+kmmlu-0253,kmmlu,0.0587228,-2.5,0.553029,0,,False,False,오답,오답
+hrm8k-0063,hrm8k,0.010753,-4.5,0.0592106,0,,False,False,정답,정답
+kmmlu-0260,kmmlu,0.0713864,-2.125,0.586168,0,,False,False,답 없음,답 없음
+reasoning-03,reasoning,0.0142268,-4.5,0.163312,0,,False,False,,
+kmmlu-0266,kmmlu,0.0931234,-1.375,0.472622,0.0829919,,False,False,답 없음,답 없음
+hrm8k-0066,hrm8k,0.0343555,-2.0625,0.1497,0,,False,False,정답,정답
+kmmlu-0273,kmmlu,0.0218928,-2.8125,0.215718,0,,False,False,답 없음,답 없음
+kmmlu-0280,kmmlu,0.0293585,-3.625,0.147802,0,,False,False,답 없음,답 없음
+hrm8k-0070,hrm8k,0.00544847,-5,0.0623196,0,,False,False,정답,정답
+foreign_source-03,foreign_source,0.0540455,-1.25,0.348644,0,,False,False,,
+kmmlu-0286,kmmlu,0.0160791,-3.625,0.154513,0,,False,False,오답,오답
+kmmlu-0293,kmmlu,0.0514576,-2.3125,0.541317,0,,False,False,오답,오답
+hrm8k-0073,hrm8k,0.0207653,-4.625,0.128494,0,,False,False,오답,오답
+kmmlu-0300,kmmlu,0.0208386,-3.75,0.185494,0,,False,False,답 없음,답 없음
+hanja_expert-04,hanja_expert,0.0555244,-2.375,1.18467,0,,False,False,,
+kmmlu-0306,kmmlu,0.0125454,-4.6875,0.176294,0,,False,False,정답,정답
+hrm8k-0076,hrm8k,0.0072239,-5.3125,0.0738545,0,,False,False,정답,정답
+kmmlu-0313,kmmlu,0.0112407,-3.25,0.151708,0,,False,False,오답,오답
+kmmlu-0320,kmmlu,0.211408,0.9375,0.605787,0.520951,107,True,True,정답,정답
+hrm8k-0080,hrm8k,0.0244159,-3.8125,0.328085,0,,False,False,답 없음,답 없음
+long_form-04,long_form,0.0993724,-2.0625,1.33735,0,,False,False,,
+kmmlu-0326,kmmlu,0.0334444,-2.625,0.195635,0,,False,False,정답,정답
+kmmlu-0333,kmmlu,0.0149659,-3.5625,0.208532,0,,False,False,오답,오답
+hrm8k-0083,hrm8k,0.0184857,-4,0.10682,0,,False,False,정답,정답
+kmmlu-0340,kmmlu,0.0106197,-3.375,0.19903,0,,False,False,정답,정답
+cjr_topic-04,cjr_topic,0.999887,11.5,86.2153,1,39,True,True,,
+kmmlu-0346,kmmlu,0.0263604,-3.625,0.170723,0,,False,False,정답,정답
+hrm8k-0086,hrm8k,0.00764657,-5.875,0.036295,0,,False,False,정답,정답
+kmmlu-0353,kmmlu,0.0246754,-3.6875,0.336597,0,,False,False,답 없음,답 없음
+kmmlu-0360,kmmlu,0.022155,-3.4375,0.197741,0,,False,False,정답,정답
+hrm8k-0090,hrm8k,0.0454777,-2.75,0.146179,0,,False,False,정답,정답
+reasoning-04,reasoning,0.0704221,-2.6875,0.413845,0,,False,False,,
+kmmlu-0366,kmmlu,0.0314884,-2.125,0.157687,0,,False,False,정답,정답
+kmmlu-0373,kmmlu,0.0299399,-2.9375,0.363819,0,,False,False,정답,정답
+hrm8k-0093,hrm8k,0.00544244,-5.1875,0.0676871,0,,False,False,정답,정답
+kmmlu-0380,kmmlu,0.00842754,-5.0625,0.0852044,0,,False,False,정답,정답
+foreign_source-04,foreign_source,0.133774,-1.25,0.184865,0.0673597,,False,False,,
+kmmlu-0386,kmmlu,0.0220847,-3.875,0.303262,0,,False,False,정답,정답
+hrm8k-0096,hrm8k,0.0215243,-3.625,0.0985704,0,,False,False,정답,정답
+kmmlu-0393,kmmlu,0.0238385,-3.4375,0.253464,0,,False,False,오답,오답
+kmmlu-0400,kmmlu,0.0223084,-3.25,0.584266,0,,False,False,오답,오답
+hrm8k-0100,hrm8k,0.0127776,-4.625,0.116152,0,,False,False,정답,정답
+hanja_expert-05,hanja_expert,0.0435048,-2.5,0.883505,0,55,False,False,,
+kmmlu-0406,kmmlu,0.0196794,-3.875,0.0705208,0,,False,False,정답,정답
+kmmlu-0413,kmmlu,0.0277106,-2.625,0.309026,0,39,False,False,정답,정답
+hrm8k-0103,hrm8k,0.0376698,-2.375,0.108304,0,,False,False,정답,정답
+kmmlu-0420,kmmlu,0.0227402,-3.75,0.26764,0,,False,False,답 없음,답 없음
+long_form-05,long_form,0.0851234,-1.625,2.00119,0,,False,False,,

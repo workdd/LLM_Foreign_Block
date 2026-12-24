@@ -1,0 +1,3 @@
+# vLLM 0.35.0 은 transformers<5.26 을 요구하므로 requirements.txt 와 다른 가상환경에 설치한다.
+# 0.31 부터 새 LogitsProcessor 인터페이스(Model Runner V2)가 있다.
+vllm>=0.31.0

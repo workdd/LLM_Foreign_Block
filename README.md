@@ -21,18 +21,8 @@ LLM 모델의 외국어 토큰 생성을 차단하는 코드 구현
 -  `blocker_torch.py`
     -   Torch Tensor 기반 외국어 토큰 차단 구현
     -   중국어, 일본어, 러시아어에 해당하는 유니코드 범위의 토큰을 식별하고 차단
-        ```
-        chinese_ranges = [
-                (0x4E00, 0x9FFF),  # CJK Unified Ideographs
-                (0x3400, 0x4DBF),  # CJK Unified Ideographs Extension A
-                (0x20000, 0x2A6DF),  # CJK Unified Ideographs Extension B
-                (0xF900, 0xFAFF),  # CJK Compatibility Ideographs
-            ]
-
-        japanese_ranges = [(0x3040, 0x309F), (0x30A0, 0x30FF), (0x31F0, 0x31FF)]  # Hiragana  # Katakana  # Katakana Phonetic Extensions
-
-        russian_ranges = [(0x0400, 0x04FF), (0x0500, 0x052F)]
-        ```
+    -   차단 범위는 `CHINESE_RANGES`, `JAPANESE_RANGES`, `RUSSIAN_RANGES` 에 있으며, `ForeignMask(tokenizer, ranges=[...])` 로 바꿀 수 있음
+    -   여러 토큰으로 나뉜 한자도 바이트 단위로 검사해 차단
 
 -   `transformers_logit_processed.py`
 
@@ -40,7 +30,7 @@ LLM 모델의 외국어 토큰 생성을 차단하는 코드 구현
 
 -   `vllm_logit_processed.py`
 
-    -   vLLM 기반 LogitProcessor 적용을 통한 중국어, 일본어, 러시아어 차단 추론 코드
+    -   vLLM 기반 LogitProcessor 적용을 통한 중국어, 일본어, 러시아어 차단 추론 코드 (vLLM 0.31 이상)
 
 -   `results.txt`
     -   전체 실험 결과에 대한 raw 파일
@@ -113,8 +103,8 @@ LLM 모델의 외국어 토큰 생성을 차단하는 코드 구현
 ```
 
 ## 성능 관련 리포트
-LogitProcessor 처리 관련 로직은, LLM 모델의 최초 generate에서 첫 번째 토큰 생성 시 한번 처리하게 됩니다.
-관련하여 기존 첫 번째 토큰 생성 시간인 TTFT가 얼마나 느려지는가에 대해 리포트를 남겨놓습니다.
+차단할 토큰은 `BlockerProcessor` 를 만들 때 한 번 계산합니다. vLLM 에서는 엔진이 뜰 때 계산합니다.
+아래는 최초 generate의 첫 번째 토큰 생성 시 계산하던 이전 버전의 측정값입니다.
 
 Qwen2.5-7B-Instruct 모델 기준
 
@@ -124,15 +114,17 @@ Qwen2.5-7B-Instruct 모델 기준
 그 이후,
 - TTFT: 101.48ms, TPS: 39.72 tokens/sec
 
-리포트 대로 첫번째 generate에서 첫 토큰 생성 시 생성 속도가 많이 느려지는 것을 알 수 있습니다.
-따라서 사용 시 warm up 과정이 한번 필요함을 공유드립니다.
+이전 버전에서는 이 지연 때문에 warm up 과정이 한번 필요했습니다. 지금은 첫 generate에서 이 계산을 하지 않습니다.
 
 ## 설치 및 사용 방법
 
 ### 필요 라이브러리 설치
 
+vLLM 과 최신 Transformers 는 요구 버전이 서로 달라 가상환경을 나눕니다.
+
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt       # Transformers
+pip install -r requirements-vllm.txt  # vLLM 0.31 이상
 ```
 
 ### Transformers 모델 실행
@@ -145,4 +137,17 @@ python transformers_logit_processed.py
 
 ```bash
 python vllm_logit_processed.py
+```
+
+요청의 `logits_processors` 에 객체를 넘기던 방식은 더 이상 쓰지 않습니다. 클래스를 엔진에 등록하고, 차단할 요청에만 `block_foreign` 을 켭니다.
+
+```python
+llm = LLM(model="Qwen/Qwen2.5-14B-Instruct", logits_processors=[BlockerProcessor])
+params = SamplingParams(max_tokens=512, extra_args={"block_foreign": True})
+```
+
+서버로 띄울 때는 이 폴더를 `PYTHONPATH` 에 넣고, 요청 본문에 `"vllm_xargs": {"block_foreign": true}` 를 넣습니다.
+
+```bash
+PYTHONPATH=. vllm serve Qwen/Qwen2.5-14B-Instruct --logits-processors vllm_logit_processed:BlockerProcessor
 ```
