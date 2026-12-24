@@ -349,4 +349,4 @@ python experiments/second_summary.py runs/second second-tasks.jsonl docs/experim
 | --- | --- | --- |
 | [Language Confusion Gate](https://arxiv.org/abs/2510.17555) | 다음 토큰에 허용할 언어 계열을 작은 MLP 로 예측해 막음 | Qwen3-30B 의 INCLUDE 답에서 중국어, 일본어 혼입이 2.21%에서 0.11%로 감소(표 3). 다른 데이터(FLORES-NO-LATIN)로 본 Qwen3-8B 의 혼입 지점에서는 99.29%가 상위 3개 후보 안에 맞는 언어의 토큰이 있음 |
 | [Smoothie-Qwen](https://arxiv.org/abs/2507.05686) | 중국어 토큰의 lm_head 가중치를 줄임 | min_scale 을 1.0에서 0.5로 낮추면 중국어 번역을 요청한 프롬프트의 중국어 억제율이 0.190에서 0.950, KMMLU 컴퓨터과학 정확도가 0.715에서 0.710(표 1) |
-| [(G)I-DLE](https://arxiv.org/abs/2503.18050) | 금지 토큰의 로짓을 `-inf` 로 바꾸고 남은 확률을 다시 정규화 | 이 분포가 금지 토큰의 확률이 0이라는 조건에서 원래 분포와의 KL 을 최소로 만든다고 설명(식 3, 5, 7). 식으로는 이 레포의 차단과 같은 분포 |
+| [(G)I-DLE](https://arxiv.org/abs/2503.18050) | 금지 토큰의 로짓을 `-inf` 로 바꾸고 남은 확률을 다시 정규화 | 이 분포가 금지 토큰의 확률이 0이라는 조건에서 원래 분포와의 KL 을 최소로 만든다고 설명(식 3, 5, 7). 논문은 단순 마스킹과 다르다고 주장하지만, 식을 비교하면 이 레포의 차단과 같은 분포임(이 문서의 해석) |
