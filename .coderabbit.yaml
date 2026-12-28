@@ -8,7 +8,6 @@ tone_instructions: >-
 reviews:
   # 가장 중요한 지적만 받고, 요약과 부가 기능은 끈다.
   profile: quiet
-  request_changes_workflow: false
   collapse_walkthrough: true
   high_level_summary: false
   changed_files_summary: false
