@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://storage.googleapis.com/coderabbit_public_assets/schema.v2.json
+# PR 마다 CodeRabbit 이 한 번 리뷰한다. 이 레포에는 CI 가 없으므로 차단 판정의 오류와
+# 두 라이브러리 구현의 차이, 문서 수치의 불일치를 먼저 보게 한다.
+language: ko-KR
+tone_instructions: >-
+  간결하게 쓰고, 차단이 잘못되는 글자나 토큰 순서를 예로 든다.
+
+reviews:
+  # 가장 중요한 지적만 받고, 요약과 부가 기능은 끈다.
+  profile: quiet
+  collapse_walkthrough: true
+  high_level_summary: false
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  assess_linked_issues: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  review_status: false
+  review_info: false
+  in_progress_fortune: false
+  enable_prompt_for_ai_agents: false
+  finishing_touches:
+    unit_tests:
+      enabled: false
+  pre_merge_checks:
+    title:
+      mode: "off"
+    description:
+      mode: "off"
+    issue_assessment:
+      mode: "off"
+  auto_review:
+    enabled: true
+    # PR 을 열 때 한 번만 리뷰한다. 다시 받으려면 PR 댓글로 요청한다.
+    auto_incremental_review: false
+    auto_pause_after_reviewed_commits: 0
+    drafts: false
+    ignore_title_keywords: ["wip", "do not merge"]
+  # 모두 리뷰한다. CSV 는 기본으로 빠지므로, 문서 수치와 비교하도록 기본 패턴을 그대로 적어 되살린다.
+  # 코드로 만든 그림과 압축 파일은 뺀다.
+  path_filters:
+    - "**"
+    - "**/*.csv"
+    - "!docs/*.svg"
+    - "!**/*.gz"
+  path_instructions:
+    - path: "blocker_torch.py"
+      instructions: >-
+        차단할 외국어 토큰이 빠지거나 한글, 영어, 기호, special 토큰까지 막는 경우를 찾는다.
+        여러 토큰으로 나뉜 글자도 글자를 완성하는 토큰에서 막는지 본다.
+    - path: "{vllm,transformers}_logit_processed.py"
+      instructions: >-
+        같은 토큰 기록에서 두 구현이 막는 토큰이 다른 경우와, vLLM 에서 요청별 설정이 섞이는 경우를 찾는다.
+    - path: "docs/**"
+      instructions: >-
+        experiments.md 의 수치가 같은 폴더의 결과 CSV 와 다르면 지적한다.
+
+chat:
+  auto_reply: true
