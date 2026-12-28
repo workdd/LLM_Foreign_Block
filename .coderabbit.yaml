@@ -23,11 +23,11 @@ reviews:
     auto_pause_after_reviewed_commits: 0
     drafts: false
     ignore_title_keywords: ["wip", "do not merge"]
-  # 모두 리뷰한다. 결과 CSV 는 문서 수치와 비교해야 하므로 빠지지 않게 직접 적는다.
+  # 모두 리뷰한다. CSV 는 기본으로 빠지므로, 문서 수치와 비교하도록 기본 패턴을 그대로 적어 되살린다.
   # 코드로 만든 그림과 압축 파일은 뺀다.
   path_filters:
     - "**"
-    - "docs/*.csv"
+    - "**/*.csv"
     - "!docs/*.svg"
     - "!**/*.gz"
   path_instructions:
