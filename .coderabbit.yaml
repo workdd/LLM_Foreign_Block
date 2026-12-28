@@ -3,19 +3,36 @@
 # 두 라이브러리 구현의 차이, 문서 수치의 불일치를 먼저 보게 한다.
 language: ko-KR
 tone_instructions: >-
-  간결하고 기술적으로 쓴다. 스타일보다 정확성을 먼저 본다.
-  차단이 잘못되면 어떤 글자나 토큰 순서에서 잘못되는지 예를 든다.
+  간결하게 쓰고, 차단이 잘못되는 글자나 토큰 순서를 예로 든다.
 
 reviews:
-  profile: chill
+  # 가장 중요한 지적만 받고, 요약과 부가 기능은 끈다.
+  profile: quiet
   request_changes_workflow: false
-  high_level_summary: true
   collapse_walkthrough: true
-  assess_linked_issues: true
-  related_issues: true
-  related_prs: true
-  poem: false
+  high_level_summary: false
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  assess_linked_issues: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  review_status: false
+  review_info: false
   in_progress_fortune: false
+  enable_prompt_for_ai_agents: false
+  finishing_touches:
+    unit_tests:
+      enabled: false
+  pre_merge_checks:
+    title:
+      mode: "off"
+    description:
+      mode: "off"
+    issue_assessment:
+      mode: "off"
   auto_review:
     enabled: true
     # PR 을 열 때 한 번만 리뷰한다. 다시 받으려면 PR 댓글로 요청한다.
@@ -33,31 +50,14 @@ reviews:
   path_instructions:
     - path: "blocker_torch.py"
       instructions: >-
-        토큰을 디코딩한 글자가 아니라 UTF-8 바이트로 분류한다. 두 방향의 오류를 모두 본다.
-        차단 범위의 글자가 빠져나가는 경우와, 한글, 영어, 숫자, 문장부호, 이모지, special 토큰까지
-        막는 경우다. 여러 토큰으로 나뉜 글자는 미완성 바이트를 상태로 기억했다가 차단할 글자를
-        완성하는 토큰에서 막아야 한다. 직전 토큰 3개(HISTORY)로 상태를 복원할 수 있는지,
-        유니코드 범위의 양 끝이 맞는지 확인한다.
+        차단할 외국어 토큰이 빠지거나 한글, 영어, 기호, special 토큰까지 막는 경우를 찾는다.
+        여러 토큰으로 나뉜 글자도 글자를 완성하는 토큰에서 막는지 본다.
     - path: "{vllm,transformers}_logit_processed.py"
       instructions: >-
-        두 파일은 같은 ForeignMask 를 쓰므로 같은 토큰 기록과 로짓에서 같은 토큰을 막아야 한다.
-        한쪽만 바뀌어 결과가 달라지는지 본다. vLLM 쪽은 block_foreign 을 켠 요청만 막는지,
-        재사용한 슬롯에 이전 요청의 설정이 남지 않는지, speculative decoding 의 draft 토큰까지
-        직전 토큰에 들어가는지 확인한다.
+        같은 토큰 기록에서 두 구현이 막는 토큰이 다른 경우와, vLLM 에서 요청별 설정이 섞이는 경우를 찾는다.
     - path: "docs/**"
       instructions: >-
-        experiments.md 의 수치를 first-run-pairs.csv, second-run-items.csv 와 비교한다.
-        문항 수, 정답률, 차이가 다르면 지적한다. CSV 로 확인할 수 없는 수치는 틀렸다고 단정하지 않는다.
-        "표:" 주석으로 감싼 표는 코드가 만들므로 손으로 고친 흔적도 본다.
-    - path: "experiments/**"
-      instructions: >-
-        결과 수치를 바꾸는 변경을 찾는다. 정답 표기가 없거나 최대 토큰에서 잘린 답은 오답으로 세고,
-        신뢰구간은 답이 아니라 문항을 단위로 구한다. 계산이나 판정 기준이 docs/experiments.md 의
-        설명과 달라지면 지적한다. 벤치마크 문항 원문이 레포에 들어가는지도 본다.
-    - path: "tests/**"
-      instructions: >-
-        막아야 할 글자와 막으면 안 되는 글자를 함께 확인하는 테스트를 우선한다.
-        차단 규칙이 바뀌면 여러 토큰으로 나뉜 글자의 테스트도 있는지 본다.
+        experiments.md 의 수치가 같은 폴더의 결과 CSV 와 다르면 지적한다.
 
 chat:
   auto_reply: true
